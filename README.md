@@ -117,9 +117,17 @@ Dynamic and results-oriented **Full Stack Developer** with hands-on experience d
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats & Trophies
+
+<p align="left">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=venki723&theme=radical&column=7" alt="Venkata's Trophies" />
+  </a>
+</p>
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=venki723&show_icons=true&theme=radical&hide_border=true" alt="Venkata's GitHub Stats" height="180px" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=venki723&theme=radical&hide_border=true" alt="Venkata's Contribution Streak" height="180px" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=venki723&layout=compact&theme=radical&hide_border=true" alt="Venkata's Top Languages" height="180px" />
 </p>
+
